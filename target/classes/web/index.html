@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARSENAL LAB · 枪械改装系统</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M4 12h14l3-3h7v4h-6l-3 3H4z" fill="currentColor"/>
+          <path d="M9 19h7l-2 7h-4z" fill="currentColor" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>ARSENAL<span>LAB</span></h1>
+        <p>枪械改装系统 · 属性计算沙盒</p>
+      </div>
+    </div>
+
+    <nav class="weapon-tabs" id="weaponTabs" aria-label="武器选择"></nav>
+
+    <div class="top-actions">
+      <button class="btn ghost" id="btnRandom" title="随机生成一套合法方案">随机方案</button>
+      <button class="btn ghost" id="btnReset" title="恢复出厂默认配置">重置出厂</button>
+    </div>
+  </header>
+
+  <main class="layout">
+
+    <!-- 左：槽位 -->
+    <aside class="panel slots-panel">
+      <div class="panel-title">
+        <span>装配槽位</span>
+        <em id="slotProgress">0 / 8</em>
+      </div>
+      <div class="slot-list" id="slotList"></div>
+      <div class="legend">
+        <span><i class="dot on"></i>已装配</span>
+        <span><i class="dot"></i>空槽位</span>
+        <span><i class="dot lock"></i>未解锁</span>
+      </div>
+    </aside>
+
+    <!-- 中：蓝图 + 配件选择 -->
+    <section class="stage">
+      <div class="stage-head">
+        <div class="stage-title">
+          <h2 id="weaponName">—</h2>
+          <p id="weaponDesc"></p>
+        </div>
+        <div class="stage-tags" id="weaponTags"></div>
+      </div>
+
+      <div class="blueprint-wrap">
+        <svg id="blueprint" viewBox="0 0 760 300" xmlns="http://www.w3.org/2000/svg" aria-label="枪械侧视图">
+          <defs>
+            <pattern id="bpGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 20 0 H 0 V 20" fill="none" stroke="rgba(255,255,255,.035)" stroke-width="1"/>
+            </pattern>
+            <pattern id="bpGridBig" width="100" height="100" patternUnits="userSpaceOnUse">
+              <path d="M 100 0 H 0 V 100" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="760" height="300" fill="url(#bpGrid)"/>
+          <rect width="760" height="300" fill="url(#bpGridBig)"/>
+
+          <g id="gun" fill="none" stroke-linejoin="round" stroke-linecap="round">
+            <!-- 枪托 -->
+            <path id="part-stock" class="part" d="M 60 133 H 202 V 169 H 82 L 60 157 Z"/>
+            <!-- 机匣 -->
+            <rect id="part-receiver" class="part fixed" x="200" y="122" width="228" height="50" rx="3"/>
+            <!-- 上导轨 -->
+            <rect id="part-rail" class="part fixed" x="208" y="112" width="212" height="10" rx="2"/>
+            <rect class="detail" x="300" y="132" width="44" height="14" rx="2"/>
+            <!-- 握把 -->
+            <path id="part-pistol" class="part fixed" d="M 240 172 H 284 L 274 232 H 230 Z"/>
+            <path class="detail" d="M 288 174 V 190 H 316 V 174"/>
+            <!-- 弹匣 -->
+            <path id="part-magazine" class="part" d="M 318 172 H 368 L 384 250 H 336 Z"/>
+            <!-- 护木 -->
+            <path id="part-handguard" class="part" d="M 428 120 H 556 L 564 128 V 162 L 556 170 H 428 Z"/>
+            <!-- 枪管 -->
+            <rect id="part-barrel" class="part" x="560" y="139" width="108" height="10"/>
+            <!-- 枪口 -->
+            <rect id="part-muzzle" class="part" x="668" y="128" width="48" height="28" rx="2"/>
+            <!-- 瞄具 -->
+            <path id="part-optic" class="part" d="M 286 112 H 338 V 104 H 286 Z M 292 104 H 332 V 88 H 292 Z"/>
+            <!-- 前握把 -->
+            <path id="part-grip" class="part" d="M 472 170 L 500 170 L 496 212 L 470 212 Z"/>
+            <!-- 战术附件 -->
+            <rect id="part-tactical" class="part" x="432" y="170" width="26" height="12" rx="1"/>
+          </g>
+
+          <g id="hotspots" class="hotspots"></g>
+
+          <text x="22" y="30" class="bp-title">SIDE ELEVATION</text>
+          <text x="22" y="46" class="bp-sub">REF. 1:1 · MODULAR RIFLE PLATFORM</text>
+          <text x="738" y="282" text-anchor="end" class="bp-sub">ARSENAL LAB · BLUEPRINT</text>
+        </svg>
+      </div>
+
+      <div class="issues" id="issues"></div>
+
+      <div class="picker" id="picker"></div>
+    </section>
+
+    <!-- 右：属性 -->
+    <aside class="panel stats-panel">
+      <div id="scoreBlock"></div>
+      <div class="derived-row" id="derivedRow"></div>
+      <div class="stats-head">
+        <span>属性面板</span>
+        <em>点击属性查看计算过程</em>
+      </div>
+      <div class="stats-list" id="statsList"></div>
+    </aside>
+
+  </main>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

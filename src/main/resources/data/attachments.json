@@ -1,0 +1,412 @@
+[
+  {
+    "id": "muzzle.flash", "name": "制式消焰器", "kind": "muzzle", "price": 120,
+    "tags": ["muzzle.device"],
+    "description": "标配消焰器。压住枪口焰，稍微收敛枪声传播距离。",
+    "mods": [
+      { "attr": "loudness", "op": "ADD", "value": -70 }
+    ]
+  },
+  {
+    "id": "muzzle.comp", "name": "补偿器", "kind": "muzzle", "price": 320,
+    "description": "上排气补偿器，抑制枪口上跳，代价是更大的枪口噪音与稍差的操控。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -7 },
+      { "attr": "recoilH", "op": "ADD", "value": -3 },
+      { "attr": "loudness", "op": "ADD", "value": 60 },
+      { "attr": "ergonomics", "op": "ADD", "value": -3 }
+    ]
+  },
+  {
+    "id": "muzzle.brake", "name": "重型制退器", "kind": "muzzle", "price": 780,
+    "description": "大开口双室制退器，压枪效果最好的常规枪口件，但侧向冲击让枪声更炸、枪身更笨。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -15 },
+      { "attr": "recoilH", "op": "ADD", "value": -6 },
+      { "attr": "loudness", "op": "ADD", "value": 110 },
+      { "attr": "ergonomics", "op": "ADD", "value": -8 },
+      { "attr": "weight", "op": "ADD", "value": 0.25 }
+    ]
+  },
+  {
+    "id": "muzzle.supp_556", "name": "5.56 消音器", "kind": "muzzle", "caliber": "5.56x45", "price": 2400,
+    "description": "5.56 毫米专用消音器。把枪声压到四成，同时降低初速、射程与人机工效。",
+    "mods": [
+      { "attr": "loudness", "op": "PCT_MUL", "value": 0.40 },
+      { "attr": "recoilV", "op": "ADD", "value": -8 },
+      { "attr": "muzzleVelocity", "op": "ADD", "value": -30 },
+      { "attr": "ergonomics", "op": "ADD", "value": -6 },
+      { "attr": "weight", "op": "ADD", "value": 0.45 },
+      { "attr": "range", "op": "ADD", "value": -25 }
+    ]
+  },
+  {
+    "id": "muzzle.supp_762", "name": "7.62×39 消音器", "kind": "muzzle", "caliber": "7.62x39", "price": 2600,
+    "description": "7.62×39 口径专用消音器，比小口径版本更重、更压枪，也更拖累操控。",
+    "mods": [
+      { "attr": "loudness", "op": "PCT_MUL", "value": 0.42 },
+      { "attr": "recoilV", "op": "ADD", "value": -10 },
+      { "attr": "muzzleVelocity", "op": "ADD", "value": -35 },
+      { "attr": "ergonomics", "op": "ADD", "value": -8 },
+      { "attr": "weight", "op": "ADD", "value": 0.50 },
+      { "attr": "range", "op": "ADD", "value": -30 }
+    ]
+  },
+  {
+    "id": "muzzle.supp_46", "name": "4.6×30 消音器", "kind": "muzzle", "caliber": "4.6x30", "price": 2100,
+    "description": "紧凑型小口径消音器，对操控影响很小。",
+    "mods": [
+      { "attr": "loudness", "op": "PCT_MUL", "value": 0.45 },
+      { "attr": "recoilV", "op": "ADD", "value": -6 },
+      { "attr": "muzzleVelocity", "op": "ADD", "value": -20 },
+      { "attr": "ergonomics", "op": "ADD", "value": -4 },
+      { "attr": "weight", "op": "ADD", "value": 0.30 },
+      { "attr": "range", "op": "ADD", "value": -15 }
+    ]
+  },
+  {
+    "id": "muzzle.supp_54r", "name": "7.62×54R 消音器", "kind": "muzzle", "caliber": "7.62x54R", "price": 3400,
+    "description": "全威力步枪弹专用的大型消音器，减震效果出色，但重得离谱。",
+    "mods": [
+      { "attr": "loudness", "op": "PCT_MUL", "value": 0.50 },
+      { "attr": "recoilV", "op": "ADD", "value": -18 },
+      { "attr": "muzzleVelocity", "op": "ADD", "value": -45 },
+      { "attr": "ergonomics", "op": "ADD", "value": -14 },
+      { "attr": "weight", "op": "ADD", "value": 0.80 },
+      { "attr": "range", "op": "ADD", "value": -40 }
+    ]
+  },
+  {
+    "id": "muzzle.akb", "name": "AK 制退器", "kind": "muzzle", "caliber": "7.62x39", "price": 240,
+    "description": "AK 制式双室制退器，针对 7.62×39 的枪口跳动做了优化。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -9 },
+      { "attr": "recoilH", "op": "ADD", "value": -4 },
+      { "attr": "loudness", "op": "ADD", "value": 40 },
+      { "attr": "ergonomics", "op": "ADD", "value": -2 }
+    ]
+  },
+
+  {
+    "id": "barrel.m4.std", "name": "M4 标准枪管", "kind": "barrel", "fits": ["m4"], "price": 0,
+    "description": "14.5 英寸标准枪管，出厂配置。",
+    "mods": []
+  },
+  {
+    "id": "barrel.m4.long", "name": "M4 长枪管", "kind": "barrel", "fits": ["m4"], "price": 1650,
+    "description": "18 英寸长枪管：更高初速与射程、更小散布，但整枪明显变笨重。",
+    "mods": [
+      { "attr": "muzzleVelocity", "op": "ADD", "value": 75 },
+      { "attr": "range", "op": "ADD", "value": 70 },
+      { "attr": "accuracy", "op": "ADD", "value": -0.18 },
+      { "attr": "recoilV", "op": "ADD", "value": -7 },
+      { "attr": "ergonomics", "op": "ADD", "value": -7 },
+      { "attr": "weight", "op": "ADD", "value": 0.35 }
+    ]
+  },
+  {
+    "id": "barrel.akm.std", "name": "AKM 标准枪管", "kind": "barrel", "fits": ["akm"], "price": 0,
+    "description": "415 毫米标准枪管，出厂配置。",
+    "mods": []
+  },
+  {
+    "id": "barrel.akm.short", "name": "AKM 短枪管", "kind": "barrel", "fits": ["akm"], "price": 900,
+    "description": "截短的枪管：更灵活、更轻，代价是初速、射程与散布。",
+    "mods": [
+      { "attr": "muzzleVelocity", "op": "ADD", "value": -55 },
+      { "attr": "range", "op": "ADD", "value": -45 },
+      { "attr": "accuracy", "op": "ADD", "value": 0.25 },
+      { "attr": "recoilV", "op": "ADD", "value": 9 },
+      { "attr": "ergonomics", "op": "ADD", "value": 7 },
+      { "attr": "weight", "op": "ADD", "value": -0.30 }
+    ]
+  },
+  {
+    "id": "barrel.mp7.std", "name": "MP7 标准枪管", "kind": "barrel", "fits": ["mp7"], "price": 0,
+    "description": "180 毫米标准枪管，出厂配置。",
+    "mods": []
+  },
+  {
+    "id": "barrel.svd.std", "name": "SVD 标准枪管", "kind": "barrel", "fits": ["svd"], "price": 0,
+    "description": "620 毫米标准枪管，出厂配置。",
+    "mods": []
+  },
+
+  {
+    "id": "hg.m4.short", "name": "M4 短护木", "kind": "handguard", "fits": ["m4"], "price": 0,
+    "tags": ["rail.side"],
+    "description": "短护木，只有侧面导轨：能装战术附件，但装不了前握把。",
+    "mods": []
+  },
+  {
+    "id": "hg.m4.long", "name": "M4 长护木", "kind": "handguard", "fits": ["m4"], "price": 1200,
+    "tags": ["rail.side", "rail.bottom"],
+    "description": "长护木，多出一整条下导轨，解锁前握把槽位；更长力臂也带来一点压枪收益。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -5 },
+      { "attr": "ergonomics", "op": "ADD", "value": -4 },
+      { "attr": "weight", "op": "ADD", "value": 0.30 }
+    ]
+  },
+  {
+    "id": "hg.akm.wood", "name": "AKM 原木护木", "kind": "handguard", "fits": ["akm"], "price": 0,
+    "description": "原木护木，没有任何导轨：前握把与战术附件槽位都无法解锁。",
+    "mods": []
+  },
+  {
+    "id": "hg.akm.rail", "name": "AKM 导轨护木", "kind": "handguard", "fits": ["akm"], "price": 1100,
+    "tags": ["rail.side", "rail.bottom"],
+    "description": "带侧轨与下轨的铝合金护木，同时解锁前握把和战术附件。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -4 },
+      { "attr": "ergonomics", "op": "ADD", "value": -3 },
+      { "attr": "weight", "op": "ADD", "value": 0.25 }
+    ]
+  },
+  {
+    "id": "hg.mp7.std", "name": "MP7 标准护木", "kind": "handguard", "fits": ["mp7"], "price": 0,
+    "tags": ["rail.side", "rail.bottom"],
+    "description": "自带上、下、侧三面导轨，到手就能装握把和战术附件。",
+    "mods": []
+  },
+  {
+    "id": "hg.svd.std", "name": "SVD 原厂护木", "kind": "handguard", "fits": ["svd"], "price": 0,
+    "description": "原厂木质护木，没有导轨。",
+    "mods": []
+  },
+  {
+    "id": "hg.svd.rail", "name": "SVD 战术护木", "kind": "handguard", "fits": ["svd"], "price": 1400,
+    "tags": ["rail.side", "rail.bottom"],
+    "description": "带双侧与下导轨的现代化护木。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -4 },
+      { "attr": "ergonomics", "op": "ADD", "value": -3 },
+      { "attr": "weight", "op": "ADD", "value": 0.30 }
+    ]
+  },
+
+  {
+    "id": "grip.vert", "name": "垂直握把", "kind": "grip", "price": 650,
+    "description": "经典垂直握把，最稳的压枪收益，代价是重量与一点点操控。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -10 },
+      { "attr": "recoilH", "op": "ADD", "value": -4 },
+      { "attr": "ergonomics", "op": "ADD", "value": -3 },
+      { "attr": "weight", "op": "ADD", "value": 0.15 }
+    ]
+  },
+  {
+    "id": "grip.angled", "name": "斜角握把", "kind": "grip", "price": 520,
+    "description": "斜角握把主打快速指向，几乎不增加重量，压枪收益较小。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": 6 },
+      { "attr": "recoilH", "op": "ADD", "value": -3 },
+      { "attr": "recoilV", "op": "ADD", "value": -3 },
+      { "attr": "weight", "op": "ADD", "value": 0.10 }
+    ]
+  },
+  {
+    "id": "grip.bipod", "name": "两脚架握把", "kind": "grip", "price": 980,
+    "conflictTags": ["mag.drum"],
+    "description": "折叠两脚架，压枪收益最高，但自重与体积让它和弹鼓互斥，也大幅拖累操控。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -18 },
+      { "attr": "recoilH", "op": "ADD", "value": -6 },
+      { "attr": "ergonomics", "op": "ADD", "value": -12 },
+      { "attr": "weight", "op": "ADD", "value": 0.55 }
+    ]
+  },
+
+  {
+    "id": "tactical.laser", "name": "战术镭射", "kind": "tactical", "price": 480,
+    "description": "激光指示器，加快指向速度并收紧腰射散布。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": 4 },
+      { "attr": "accuracy", "op": "ADD", "value": -0.10 },
+      { "attr": "weight", "op": "ADD", "value": 0.08 }
+    ]
+  },
+  {
+    "id": "tactical.light", "name": "战术灯", "kind": "tactical", "price": 380,
+    "description": "枪灯，小幅提升操控，没有射击层面的收益。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": 2 },
+      { "attr": "weight", "op": "ADD", "value": 0.12 }
+    ]
+  },
+  {
+    "id": "tactical.combo", "name": "镭射灯组合", "kind": "tactical", "price": 760,
+    "description": "镭射与枪灯一体，效果略强于单独装备，但更重。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": 5 },
+      { "attr": "accuracy", "op": "ADD", "value": -0.12 },
+      { "attr": "weight", "op": "ADD", "value": 0.20 }
+    ]
+  },
+
+  {
+    "id": "optic.reddot", "name": "红点镜", "kind": "optic", "price": 420,
+    "description": "轻量红点，几乎不拖累操控。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": -2 },
+      { "attr": "weight", "op": "ADD", "value": 0.12 }
+    ]
+  },
+  {
+    "id": "optic.holo", "name": "全息镜", "kind": "optic", "price": 680,
+    "description": "视场更大的全息瞄具，比红点略重。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": -3 },
+      { "attr": "weight", "op": "ADD", "value": 0.18 }
+    ]
+  },
+  {
+    "id": "optic.scope4x", "name": "4 倍瞄准镜", "kind": "optic", "price": 1500,
+    "description": "4 倍光学镜：把有效射程延长 60 米，但开镜慢、重量大。",
+    "mods": [
+      { "attr": "range", "op": "ADD", "value": 60 },
+      { "attr": "ergonomics", "op": "ADD", "value": -7 },
+      { "attr": "weight", "op": "ADD", "value": 0.35 },
+      { "attr": "accuracy", "op": "ADD", "value": -0.05 }
+    ]
+  },
+
+  {
+    "id": "mag.m4.30", "name": "M4 30 发弹匣", "kind": "magazine", "fits": ["m4"], "caliber": "5.56x45", "price": 0,
+    "description": "出厂标配 30 发弹匣。",
+    "mods": [ { "attr": "magazine", "op": "SET", "value": 30 } ]
+  },
+  {
+    "id": "mag.m4.45", "name": "M4 45 发弹匣", "kind": "magazine", "fits": ["m4"], "caliber": "5.56x45", "price": 380,
+    "description": "扩容弹匣，多 15 发，略重。",
+    "mods": [
+      { "attr": "magazine", "op": "SET", "value": 45 },
+      { "attr": "ergonomics", "op": "ADD", "value": -2 },
+      { "attr": "weight", "op": "ADD", "value": 0.15 }
+    ]
+  },
+  {
+    "id": "mag.m4.drum", "name": "M4 100 发弹鼓", "kind": "magazine", "fits": ["m4"], "caliber": "5.56x45", "price": 2600,
+    "tags": ["mag.drum"],
+    "description": "100 发弹鼓：火力持续性拉满，但笨重、换弹更慢，且无法与两脚架共存。",
+    "mods": [
+      { "attr": "magazine", "op": "SET", "value": 100 },
+      { "attr": "ergonomics", "op": "ADD", "value": -10 },
+      { "attr": "weight", "op": "ADD", "value": 0.85 },
+      { "attr": "reload", "op": "ADD", "value": 0.60 }
+    ]
+  },
+  {
+    "id": "mag.akm.30", "name": "AKM 30 发弹匣", "kind": "magazine", "fits": ["akm"], "caliber": "7.62x39", "price": 0,
+    "description": "出厂标配 30 发金属弹匣。",
+    "mods": [ { "attr": "magazine", "op": "SET", "value": 30 } ]
+  },
+  {
+    "id": "mag.akm.45", "name": "AKM 45 发弹匣", "kind": "magazine", "fits": ["akm"], "caliber": "7.62x39", "price": 420,
+    "description": "扩容弹匣，更重也更影响操控。",
+    "mods": [
+      { "attr": "magazine", "op": "SET", "value": 45 },
+      { "attr": "ergonomics", "op": "ADD", "value": -3 },
+      { "attr": "weight", "op": "ADD", "value": 0.20 }
+    ]
+  },
+  {
+    "id": "mag.mp7.40", "name": "MP7 40 发弹匣", "kind": "magazine", "fits": ["mp7"], "caliber": "4.6x30", "price": 0,
+    "description": "出厂标配 40 发弹匣。",
+    "mods": [ { "attr": "magazine", "op": "SET", "value": 40 } ]
+  },
+  {
+    "id": "mag.mp7.60", "name": "MP7 60 发弹匣", "kind": "magazine", "fits": ["mp7"], "caliber": "4.6x30", "price": 460,
+    "description": "加长弹匣，多 20 发，几乎不影响操控。",
+    "mods": [
+      { "attr": "magazine", "op": "SET", "value": 60 },
+      { "attr": "ergonomics", "op": "ADD", "value": -2 },
+      { "attr": "weight", "op": "ADD", "value": 0.10 }
+    ]
+  },
+  {
+    "id": "mag.svd.10", "name": "SVD 10 发弹匣", "kind": "magazine", "fits": ["svd"], "caliber": "7.62x54R", "price": 0,
+    "description": "出厂标配 10 发弹匣。",
+    "mods": [ { "attr": "magazine", "op": "SET", "value": 10 } ]
+  },
+  {
+    "id": "mag.svd.20", "name": "SVD 20 发弹匣", "kind": "magazine", "fits": ["svd"], "caliber": "7.62x54R", "price": 720,
+    "description": "20 发扩容弹匣：弹容量翻倍，但换弹更慢、整枪更沉。",
+    "mods": [
+      { "attr": "magazine", "op": "SET", "value": 20 },
+      { "attr": "ergonomics", "op": "ADD", "value": -5 },
+      { "attr": "weight", "op": "ADD", "value": 0.35 },
+      { "attr": "reload", "op": "ADD", "value": 0.40 }
+    ]
+  },
+
+  {
+    "id": "stock.m4.std", "name": "M4 标准枪托", "kind": "stock", "fits": ["m4"], "price": 0,
+    "description": "出厂伸缩托，无属性修正。",
+    "mods": []
+  },
+  {
+    "id": "stock.m4.heavy", "name": "M4 重型枪托", "kind": "stock", "fits": ["m4"], "price": 1350,
+    "description": "配重枪托，大幅压低后坐力，但明显拖慢操控。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -12 },
+      { "attr": "recoilH", "op": "ADD", "value": -7 },
+      { "attr": "ergonomics", "op": "ADD", "value": -8 },
+      { "attr": "weight", "op": "ADD", "value": 0.32 }
+    ]
+  },
+  {
+    "id": "stock.m4.light", "name": "M4 轻量枪托", "kind": "stock", "fits": ["m4"], "price": 560,
+    "description": "轻量化枪托：操控更灵活、整枪更轻，但没有任何缓冲，后坐力更大。",
+    "mods": [
+      { "attr": "ergonomics", "op": "ADD", "value": 6 },
+      { "attr": "recoilV", "op": "ADD", "value": 5 },
+      { "attr": "weight", "op": "ADD", "value": -0.22 }
+    ]
+  },
+  {
+    "id": "stock.akm.std", "name": "AKM 标准枪托", "kind": "stock", "fits": ["akm"], "price": 0,
+    "description": "出厂木质固定托，无属性修正。",
+    "mods": []
+  },
+  {
+    "id": "stock.akm.heavy", "name": "AKM 重型枪托", "kind": "stock", "fits": ["akm"], "price": 1420,
+    "description": "加厚配重枪托，压枪收益很高，代价是笨重。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -14 },
+      { "attr": "recoilH", "op": "ADD", "value": -8 },
+      { "attr": "ergonomics", "op": "ADD", "value": -9 },
+      { "attr": "weight", "op": "ADD", "value": 0.40 }
+    ]
+  },
+  {
+    "id": "stock.mp7.std", "name": "MP7 标准枪托", "kind": "stock", "fits": ["mp7"], "price": 0,
+    "description": "出厂伸缩托，无属性修正。",
+    "mods": []
+  },
+  {
+    "id": "stock.mp7.heavy", "name": "MP7 重型枪托", "kind": "stock", "fits": ["mp7"], "price": 980,
+    "description": "配重托，小幅压低后坐力。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -9 },
+      { "attr": "recoilH", "op": "ADD", "value": -5 },
+      { "attr": "ergonomics", "op": "ADD", "value": -5 },
+      { "attr": "weight", "op": "ADD", "value": 0.20 }
+    ]
+  },
+  {
+    "id": "stock.svd.std", "name": "SVD 标准枪托", "kind": "stock", "fits": ["svd"], "price": 0,
+    "description": "出厂木质枪托，无属性修正。",
+    "mods": []
+  },
+  {
+    "id": "stock.svd.heavy", "name": "SVD 重型枪托", "kind": "stock", "fits": ["svd"], "price": 1600,
+    "description": "重型配重枪托，把这把全威力步枪的后坐力压回可用范围，但更笨重。",
+    "mods": [
+      { "attr": "recoilV", "op": "ADD", "value": -16 },
+      { "attr": "recoilH", "op": "ADD", "value": -8 },
+      { "attr": "ergonomics", "op": "ADD", "value": -10 },
+      { "attr": "weight", "op": "ADD", "value": 0.50 }
+    ]
+  }
+]

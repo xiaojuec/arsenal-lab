@@ -1,0 +1,87 @@
+[
+  {
+    "id": "m4a1",
+    "name": "M4A1",
+    "category": "突击步枪",
+    "caliber": "5.56x45",
+    "tags": ["m4"],
+    "price": 38000,
+    "description": "5.56 毫米口径的模块化突击步枪，配件生态最完整的平台，适合当作改枪入门枪。",
+    "base": {
+      "damage": 42, "fireRate": 800, "recoilV": 68, "recoilH": 42, "ergonomics": 62,
+      "accuracy": 1.85, "range": 320, "muzzleVelocity": 880, "magazine": 30,
+      "reload": 2.6, "loudness": 400, "weight": 3.1
+    },
+    "slots": ["muzzle", "barrel", "handguard", "grip", "tactical", "optic", "magazine", "stock"],
+    "defaultBuild": {
+      "muzzle": "muzzle.flash",
+      "barrel": "barrel.m4.std",
+      "handguard": "hg.m4.short",
+      "magazine": "mag.m4.30",
+      "stock": "stock.m4.std"
+    }
+  },
+  {
+    "id": "akm",
+    "name": "AKM",
+    "category": "突击步枪",
+    "caliber": "7.62x39",
+    "tags": ["akm"],
+    "price": 32000,
+    "description": "7.62 毫米口径的经典突击步枪，单发伤害高、后坐力大，原木护木没有导轨，想加握把必须换护木。",
+    "base": {
+      "damage": 62, "fireRate": 600, "recoilV": 92, "recoilH": 58, "ergonomics": 48,
+      "accuracy": 2.40, "range": 340, "muzzleVelocity": 715, "magazine": 30,
+      "reload": 3.0, "loudness": 460, "weight": 3.6
+    },
+    "slots": ["muzzle", "barrel", "handguard", "grip", "tactical", "optic", "magazine", "stock"],
+    "defaultBuild": {
+      "barrel": "barrel.akm.std",
+      "handguard": "hg.akm.wood",
+      "magazine": "mag.akm.30",
+      "stock": "stock.akm.std"
+    }
+  },
+  {
+    "id": "mp7",
+    "name": "MP7A2",
+    "category": "冲锋枪",
+    "caliber": "4.6x30",
+    "tags": ["mp7"],
+    "price": 42000,
+    "description": "4.6 毫米口径的个人防卫武器，射速极高、操控轻快，但单发伤害低、射程有限。",
+    "base": {
+      "damage": 28, "fireRate": 950, "recoilV": 48, "recoilH": 36, "ergonomics": 72,
+      "accuracy": 2.10, "range": 180, "muzzleVelocity": 440, "magazine": 40,
+      "reload": 2.4, "loudness": 340, "weight": 1.9
+    },
+    "slots": ["muzzle", "barrel", "handguard", "grip", "tactical", "optic", "magazine", "stock"],
+    "defaultBuild": {
+      "barrel": "barrel.mp7.std",
+      "handguard": "hg.mp7.std",
+      "magazine": "mag.mp7.40",
+      "stock": "stock.mp7.std"
+    }
+  },
+  {
+    "id": "svd",
+    "name": "SVD",
+    "category": "精确射手步枪",
+    "caliber": "7.62x54R",
+    "tags": ["svd"],
+    "price": 56000,
+    "description": "7.62×54R 口径的精确射手步枪，单发伤害极高、射程远，但后坐力与人机工效都很糟糕。",
+    "base": {
+      "damage": 118, "fireRate": 220, "recoilV": 135, "recoilH": 82, "ergonomics": 34,
+      "accuracy": 1.20, "range": 620, "muzzleVelocity": 830, "magazine": 10,
+      "reload": 3.2, "loudness": 620, "weight": 4.3
+    },
+    "slots": ["muzzle", "barrel", "handguard", "grip", "tactical", "optic", "magazine", "stock"],
+    "defaultBuild": {
+      "barrel": "barrel.svd.std",
+      "handguard": "hg.svd.std",
+      "magazine": "mag.svd.10",
+      "stock": "stock.svd.std"
+    }
+  }
+]

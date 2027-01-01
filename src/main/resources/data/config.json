@@ -1,0 +1,43 @@
+{
+  "_comment": "全局配置：槽位模板 + 评分权重。改这里就能改版本平衡，不需要动代码。",
+
+  "slotTemplates": {
+    "muzzle": {
+      "name": "枪口装置", "kind": "muzzle", "required": false
+    },
+    "barrel": {
+      "name": "枪管", "kind": "barrel", "required": true
+    },
+    "handguard": {
+      "name": "护木", "kind": "handguard", "required": false
+    },
+    "grip": {
+      "name": "前握把", "kind": "grip", "required": false,
+      "gate": { "slotId": "handguard", "requiredTag": "rail.bottom" }
+    },
+    "tactical": {
+      "name": "战术附件", "kind": "tactical", "required": false,
+      "gate": { "slotId": "handguard", "requiredTag": "rail.side" }
+    },
+    "optic": {
+      "name": "瞄具", "kind": "optic", "required": false
+    },
+    "magazine": {
+      "name": "弹匣", "kind": "magazine", "required": true
+    },
+    "stock": {
+      "name": "枪托", "kind": "stock", "required": true
+    }
+  },
+
+  "scoring": [
+    { "key": "burstDps",     "label": "爆发输出", "weight": 0.16, "start": 380, "end": 680 },
+    { "key": "sustainedDps", "label": "持续输出", "weight": 0.12, "start": 180, "end": 420 },
+    { "key": "recoilTotal",  "label": "后坐控制", "weight": 0.24, "start": 140, "end": 35 },
+    { "key": "ergonomics",   "label": "人机工效", "weight": 0.14, "start": 5,   "end": 75 },
+    { "key": "accuracy",     "label": "散布精度", "weight": 0.11, "start": 3.0, "end": 1.0 },
+    { "key": "range",        "label": "有效射程", "weight": 0.11, "start": 150, "end": 520 },
+    { "key": "magazine",     "label": "弹匣容量", "weight": 0.06, "start": 10,  "end": 60 },
+    { "key": "weight",       "label": "重量控制", "weight": 0.06, "start": 6.0, "end": 2.0 }
+  ]
+}
